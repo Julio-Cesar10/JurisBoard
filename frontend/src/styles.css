@@ -26,3 +26,8 @@ button{cursor:pointer}button:hover{border-color:var(--gd)}button.p{background:va
 .np{position:absolute;right:0;top:40px;width:min(340px,92vw);background:var(--s1);border:1px solid var(--gd);border-radius:6px;z-index:5;padding:8px}
 .nt{padding:6px;border-radius:4px;cursor:pointer;font-size:14px}.nt:hover{background:var(--s2)}.nt.u{border-left:3px solid var(--gd)}
 a{color:var(--gd)}
+.tabs{display:flex;gap:4px;padding:8px 20px 0;border-bottom:1px solid var(--ln);flex-wrap:wrap}
+.tabs button{border:0;border-radius:4px 4px 0 0;background:transparent;font-family:Oswald,"Arial Narrow",sans-serif;letter-spacing:.03em}
+.tabs button.on{background:var(--s2);color:var(--gd);border-bottom:2px solid var(--gd)}
+label{display:inline-flex;gap:6px;align-items:center}
+textarea{font:inherit}
